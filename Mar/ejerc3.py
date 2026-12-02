@@ -3,6 +3,7 @@ y verifica si es mayor de edad (18+) """
 
 from datetime import date
 
+
 anio_actual = date.today().year
 anio_nac = int(input("Ingrese su año de nacimiento: "))
 

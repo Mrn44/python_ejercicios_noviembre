@@ -18,6 +18,7 @@ Rol1="admin"
 Rol2="editor"
 Rol3="visitante"
 
+
 if usuario=="admin" and contrasena=="123" and rol==Rol1:
     print("Acceso como admin")
 elif usuario=="admin" and contrasena=="123" and rol==Rol2:
